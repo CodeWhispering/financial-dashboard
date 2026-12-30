@@ -1,0 +1,29 @@
+{
+  "name": "financial-dashboard",
+  "version": "1.0.0",
+  "description": "Painel de finanças pessoais em Vue 3: importa extratos OFX e CSV dos bancos, categoriza por regras, acompanha orçamento por categoria e mostra a evolução em gráficos próprios.",
+  "type": "module",
+  "private": true,
+  "author": "NullVulp",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.3.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
