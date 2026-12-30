@@ -2,7 +2,7 @@
 
 # Caixa — painel de finanças pessoais
 
-[![Testes](https://github.com/NullVulp/financial-dashboard/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/financial-dashboard/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/financial-dashboard/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/financial-dashboard/actions/workflows/testes.yml)
 
 Painel de finanças em **Vue 3** que começa pelo arquivo que o seu banco já entrega: importe o extrato **OFX** (o "salvar extrato" do internet banking) ou **CSV**, e o painel categoriza os lançamentos por regras, acompanha o **orçamento por categoria** e mostra a evolução em gráficos próprios. **Os dados ficam no seu navegador.**
 
@@ -74,7 +74,7 @@ financial-dashboard/
 Requisitos: **Node.js 20+** e npm.
 
 ```bash
-git clone https://github.com/NullVulp/financial-dashboard.git
+git clone https://github.com/CodeWhispering/financial-dashboard.git
 cd financial-dashboard
 npm install
 npm run dev       # http://localhost:5173
@@ -113,9 +113,9 @@ O teste de interface no Chrome (desktop e mobile) importa um OFX em Windows-1252
 Quatro projetos de finanças, cada um para um público:
 
 - **#17 Dashboard financeiro (este):** pessoa física, pelo extrato: importa OFX/CSV do banco e categoriza por regras.
-- [#37 API financeira](https://github.com/NullVulp/finance-api): empresa, pelo caixa: contas a pagar e a receber, juros, fluxo projetado e conciliação.
-- [#65 Controle de despesas empresariais](https://github.com/NullVulp/expense-tracker): empresa, pelas despesas da equipe: comprovantes, política, aprovação e reembolso.
-- [#93 Finanças pessoais com cartão, metas e patrimônio](https://github.com/NullVulp/finance-app-charts): pessoa física, pelo planejamento: cartão com fatura, orçamento, metas e patrimônio.
+- [#37 API financeira](https://github.com/CodeWhispering/finance-api): empresa, pelo caixa: contas a pagar e a receber, juros, fluxo projetado e conciliação.
+- [#65 Controle de despesas empresariais](https://github.com/CodeWhispering/expense-tracker): empresa, pelas despesas da equipe: comprovantes, política, aprovação e reembolso.
+- [#93 Finanças pessoais com cartão, metas e patrimônio](https://github.com/CodeWhispering/finance-app-charts): pessoa física, pelo planejamento: cartão com fatura, orçamento, metas e patrimônio.
 
 ## Licença
 

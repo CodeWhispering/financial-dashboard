@@ -4,7 +4,7 @@
   "description": "Painel de finanças pessoais em Vue 3: importa extratos OFX e CSV dos bancos, categoriza por regras, acompanha orçamento por categoria e mostra a evolução em gráficos próprios.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "vite",
